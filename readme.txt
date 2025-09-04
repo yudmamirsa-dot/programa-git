@@ -1,1 +1,1 @@
-mi proyecto gestion tienda
+Proyecto SENA
